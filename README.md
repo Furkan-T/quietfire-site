@@ -1,6 +1,6 @@
-# Ashbox website
+# Quietfire website
 
-Privacy policy and support pages for the iPhone app Ashbox: Burn & Let Go.
+Privacy policy and support pages for the iPhone app Quietfire: Burn & Let Go.
 
 - `index.html`: start page
 - `privacy/`: privacy policy
